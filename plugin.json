@@ -99,7 +99,7 @@
         "displayName": "Harlington Formations",
         "websiteURL": "https://edu.harlington.eu",
         "logo": "./assets/logo.png",
-        "brandColor": "#FFFFFF",
+        "brandColor": "#1F2951",
         "supportURL": "https://edu.harlington.eu/contact",
         "longDescription": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14 packs across 6 regulated sectors, statutory continuing-education (CLE) quota validation, SHA-256 credential verification, and enterprise enrollment conventions.",
         "defaultPrompt": [
