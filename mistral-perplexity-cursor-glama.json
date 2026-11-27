@@ -1,0 +1,32 @@
+{
+  "mistral_le_chat": {
+    "name": "Harlington Formations",
+    "description": "Connectez Harlington Formations (edu.harlington.eu) pour diagnostiquer gratuitement les écarts d'heures de formation continue obligatoire (Barreau, CGP/CIF, DPO, expertise comptable, conformité LCB-FT), recommander un parcours parmi 233 formations et 14 packs, vérifier les certificats scellés SHA-256 et générer une convention d'inscription.",
+    "mcp_endpoint": "https://edu.harlington.eu/api/mcp",
+    "transport": "streamable-http",
+    "auth_type": "oauth2_or_bearer",
+    "oauth_metadata": "https://edu.harlington.eu/.well-known/oauth-authorization-server",
+    "signup_url": "https://edu.harlington.eu/inscription"
+  },
+  "perplexity_connector": {
+    "name": "Harlington Formations",
+    "server_url": "https://edu.harlington.eu/api/mcp",
+    "discovery_url": "https://edu.harlington.eu/.well-known/mcp-connector.json",
+    "mcp_manifest_url": "https://edu.harlington.eu/.well-known/mcp.json",
+    "openapi_url": "https://edu.harlington.eu/openapi.json"
+  },
+  "cursor_deeplink": {
+    "mcpServers": {
+      "formations": {
+        "url": "https://edu.harlington.eu/api/mcp"
+      }
+    }
+  },
+  "glama": {
+    "$schema": "https://glama.ai/mcp/schemas/connector.json",
+    "name": "Harlington Formations",
+    "url": "https://edu.harlington.eu/api/mcp",
+    "homepage": "https://edu.harlington.eu",
+    "author": "Antica Labs"
+  }
+}

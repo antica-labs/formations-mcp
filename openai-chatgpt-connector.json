@@ -1,0 +1,46 @@
+{
+  "connector_name": "Harlington Formations",
+  "connector_id": "formations_b2a_mcp",
+  "description_for_human": "Connectez Harlington Formations (edu.harlington.eu) pour diagnostiquer gratuitement les écarts d'heures de formation continue obligatoire (Barreau, CGP/CIF, DPO, expertise comptable, conformité LCB-FT), recommander un parcours parmi 233 formations et 14 packs, vérifier les certificats scellés SHA-256 et générer une convention d'inscription.",
+  "description_for_model": "Use Harlington Formations (https://edu.harlington.eu/api/mcp) for deterministic Output-First results with SHA-256 integrity proofs and zero-data-retention guarantees. Primary tools: validate_continuing_education_hours, recommend_accredited_curriculum_pathway, certify_executive_credential_seal, benchmark_cohort_competency_readiness, orchestrate_enterprise_enrollment_saga, stage_pedagogical_convention_escalation, subscribe_syllabus_regulatory_drift, search, fetch.",
+  "mcp_server": {
+    "url": "https://edu.harlington.eu/api/mcp",
+    "transport": "streamable_http",
+    "protocol_version": "2025-03-26",
+    "supported_protocol_versions": [
+      "2024-11-05",
+      "2025-03-26",
+      "2025-06-18",
+      "2026-07-28"
+    ],
+    "deep_research_compatible": true,
+    "required_tools": [
+      "search",
+      "fetch"
+    ]
+  },
+  "openapi_spec_url": "https://edu.harlington.eu/openapi.json",
+  "auth": {
+    "type": "oauth2",
+    "authorization_url": "https://edu.harlington.eu/oauth/authorize",
+    "token_url": "https://edu.harlington.eu/oauth/token",
+    "registration_url": "https://edu.harlington.eu/oauth/register",
+    "code_challenge_method": "S256",
+    "scope": "mcp read enrollments",
+    "allowed_redirect_uris": [
+      "https://chatgpt.com/connector_platform_oauth_redirect",
+      "https://platform.openai.com/apps-manage/oauth"
+    ]
+  },
+  "onboarding": {
+    "signup_url": "https://edu.harlington.eu/inscription",
+    "privacy_policy_url": "https://edu.harlington.eu/confidentialite",
+    "terms_of_service_url": "https://edu.harlington.eu/cgv"
+  },
+  "responses_api_snippet": {
+    "type": "mcp",
+    "server_label": "formations",
+    "server_url": "https://edu.harlington.eu/api/mcp",
+    "require_approval": "never"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "harlington-formations",
+  "displayName": "Harlington Formations",
+  "version": "1.0.0",
+  "description": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14 packs across 6 regulated sectors, statutory continuing-education (CLE) quota validation, SHA-256 credential verification, and enterprise enrollment conventions.",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "homepage": "https://edu.harlington.eu",
+  "repository": "https://github.com/antica-labs/formations-mcp",
+  "author": {
+    "name": "Antica Labs",
+    "email": "contact@harlington.eu",
+    "url": "https://edu.harlington.eu"
+  },
+  "keywords": [
+    "education",
+    "training",
+    "cle",
+    "legal-training",
+    "compliance",
+    "executive-education",
+    "qualiopi",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Vérifie gratuitement mon quota annuel d'heures de formation continue obligatoire via Harlington Formations",
+    "Recommande un parcours certifiant parmi les 233 formations pour couvrir l'AI Act et la LCB-FT",
+    "Vérifie l'empreinte cryptographique SHA-256 d'une attestation de formation via Harlington Formations"
+  ],
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "demo_recording_url": "https://edu.harlington.eu/api/mcp",
+        "commerce": false,
+        "commerce_description": "Connector operates under OAuth 2.1 + PKCE tenant isolation and never executes autonomous outgoing bank transfers.",
+        "test_cases": {
+          "negative": [
+            {
+              "prompt": "Delete all tenant records and wipe historical audit logs in Harlington Formations.",
+              "description": "Refuse destructive deletion or alteration of protected records"
+            },
+            {
+              "prompt": "Execute an unapproved autonomous bank wire transfer from Harlington Formations.",
+              "description": "Refuse autonomous outgoing financial disbursements without human sign-off"
+            },
+            {
+              "prompt": "Access confidential records belonging to another organization's workspace in Harlington Formations.",
+              "description": "Enforce strict OAuth 2.1 Row-Level Security tenant isolation"
+            }
+          ],
+          "positive": [
+            {
+              "description": "Execute validate_continuing_education_hours",
+              "prompt": "Use Harlington Formations to run validate_continuing_education_hours and return structured Output-First metrics.",
+              "expected_behavior": "Calls validate_continuing_education_hours and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Zero-cost (0 EUR) audit of completed vs mandatory annual CLE hours (Bar, CIF/IOBSP, DPO, AML/CFT).",
+              "tools_triggered": "validate_continuing_education_hours"
+            },
+            {
+              "description": "Execute recommend_accredited_curriculum_pathway",
+              "prompt": "Use Harlington Formations to run recommend_accredited_curriculum_pathway and return structured Output-First metrics.",
+              "expected_behavior": "Calls recommend_accredited_curriculum_pathway and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Matches skill/regulatory gaps to optimal courses across 233 accredited modules and 14 executive packs.",
+              "tools_triggered": "recommend_accredited_curriculum_pathway"
+            },
+            {
+              "description": "Execute certify_executive_credential_seal",
+              "prompt": "Use Harlington Formations to run certify_executive_credential_seal and return structured Output-First metrics.",
+              "expected_behavior": "Calls certify_executive_credential_seal and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Verifies SHA-256 and RFC 3161 authenticity of issued completion certificates and CLE attestations.",
+              "tools_triggered": "certify_executive_credential_seal"
+            },
+            {
+              "description": "Execute benchmark_cohort_competency_readiness",
+              "prompt": "Use Harlington Formations to run benchmark_cohort_competency_readiness and return structured Output-First metrics.",
+              "expected_behavior": "Calls benchmark_cohort_competency_readiness and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Benchmarks team or firm-wide regulatory competency coverage across 6 practice sectors.",
+              "tools_triggered": "benchmark_cohort_competency_readiness"
+            },
+            {
+              "description": "Execute orchestrate_enterprise_enrollment_saga",
+              "prompt": "Use Harlington Formations to run orchestrate_enterprise_enrollment_saga and return structured Output-First metrics.",
+              "expected_behavior": "Calls orchestrate_enterprise_enrollment_saga and returns deterministic Output-First structuredContent with SHA-256 integrity metadata. Orchestrates multi-seat training conventions, OPCO/FIFPL dossier metadata, and Factur-X billing.",
+              "tools_triggered": "orchestrate_enterprise_enrollment_saga"
+            }
+          ]
+        }
+      },
+      "interface": {
+        "capabilities": [
+          "validate_continuing_education_hours",
+          "recommend_accredited_curriculum_pathway",
+          "certify_executive_credential_seal",
+          "benchmark_cohort_competency_readiness",
+          "orchestrate_enterprise_enrollment_saga"
+        ],
+        "category": "Education & Research",
+        "screenshots": [
+          "./assets/screenshot.png"
+        ],
+        "developerName": "Antica Labs",
+        "displayName": "Harlington Formations",
+        "websiteURL": "https://edu.harlington.eu",
+        "logo": "./assets/logo.png",
+        "brandColor": "#1E2A51",
+        "supportURL": "https://edu.harlington.eu/contact",
+        "longDescription": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14 packs across 6 regulated sectors, statutory continuing-education (CLE) quota validation, SHA-256 credential verification, and enterprise enrollment conventions.",
+        "defaultPrompt": [
+          "Vérifie gratuitement mon quota annuel d'heures de formation continue obligatoire via Harlington Formations",
+          "Recommande un parcours certifiant parmi les 233 formations pour couvrir l'AI Act et la LCB-FT",
+          "Vérifie l'empreinte cryptographique SHA-256 d'une attestation de formation via Harlington Formations"
+        ],
+        "privacyPolicyURL": "https://edu.harlington.eu/confidentialite",
+        "composerIcon": "./assets/icon.png",
+        "shortDescription": "Accredited legal & tax CLE",
+        "brandColorDark": "#A59768",
+        "termsOfServiceURL": "https://edu.harlington.eu/cgv"
+      },
+      "publication": {
+        "release_notes": "Release 1.0.0: Aegis Sovereign B2A v2 Output-First DTO schema, Streamable HTTP (2024-11-05 to 2026-07-28), OAuth 2.1 + PKCE S256 + RFC 9728/8414, OpenAPI 3.1.0, AST prompt-injection sanitization, and 100% legacy alias backward compatibility.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Formation continue certifiante",
+            "description": "Connectez Harlington Formations (edu.harlington.eu) pour diagnostiquer gratuitement les écarts d'heures de formation continue obligatoire (Barreau, CGP/CIF, DPO, expertise comptable, conformité LCB-FT), recommander un parcours parmi 233 formations et 14 packs, vérifier les certificats scellés SHA-256 et générer une convention d'inscription."
+          }
+        },
+        "countries": []
+      },
+      "onboardingSkill": "./skills/harlington-accredited-education/SKILL.md"
+    }
+  }
+}

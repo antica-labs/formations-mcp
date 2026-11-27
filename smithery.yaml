@@ -1,0 +1,11 @@
+# Smithery.ai MCP Server Configuration — Harlington Formations
+startCommand:
+  type: http
+  url: https://edu.harlington.eu/api/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: OAuth 2.1 / API Bearer Token
+        description: Obtain via OAuth 2.1 PKCE (https://edu.harlington.eu/.well-known/oauth-authorization-server) or workspace settings.

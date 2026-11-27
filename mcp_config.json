@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "formations": {
+      "url": "https://edu.harlington.eu/api/mcp",
+      "oauth": {
+        "clientId": "antigravity-marketplace-client"
+      }
+    }
+  }
+}

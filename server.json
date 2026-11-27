@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "eu.harlington.edu/formations",
+  "title": "Harlington Formations — Accredited Legal, Tax & AI Executive Education",
+  "description": "233 executive courses & 14 packs: Bar/regulated CLE quota validation, enrollment sagas & credentials.",
+  "version": "1.0.0",
+  "websiteUrl": "https://edu.harlington.eu",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/antica-labs/formations-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/antica-labs/formations-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edu.harlington.eu/api/mcp"
+    }
+  ]
+}

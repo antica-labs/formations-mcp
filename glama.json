@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "antica-labs"
+  ],
+  "name": "Harlington Formations",
+  "description": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14 packs across 6 regulated sectors, statutory continuing-education (CLE) quota validation, SHA-256 credential verification, and enterprise enrollment conventions.",
+  "homepage": "https://edu.harlington.eu",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://edu.harlington.eu/api/mcp"
+  }
+}
