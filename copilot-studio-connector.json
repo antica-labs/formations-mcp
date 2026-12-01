@@ -1,0 +1,99 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Harlington Formations",
+    "description": "Accredited executive education connector for Harlington Formations (edu.harlington.eu): 233 specialized courses and 14 packs across 6 regulated sectors, statutory continuing-education (CLE) quota validation, SHA-256 credential verification, and enterprise enrollment conventions.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Antica Labs",
+      "url": "https://edu.harlington.eu/contact",
+      "email": "contact@harlington.eu"
+    },
+    "x-logo": {
+      "url": "https://raw.githubusercontent.com/antica-labs/formations-mcp/main/assets/logo.png",
+      "backgroundColor": "#1F2951"
+    }
+  },
+  "host": "edu.harlington.eu",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json",
+    "text/event-stream"
+  ],
+  "paths": {
+    "/api/mcp": {
+      "post": {
+        "summary": "Harlington Formations Remote MCP Server",
+        "description": "233 executive courses & 14 packs: Bar CLE quota validation, enrollment sagas & SHA-256 credentials.",
+        "x-ms-agentic-protocol": "mcp-streamable-1.0",
+        "operationId": "InvokeMCP",
+        "responses": {
+          "200": {
+            "description": "Streamable HTTP MCP JSON-RPC response"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {},
+  "parameters": {},
+  "responses": {},
+  "securityDefinitions": {
+    "oauth2-auth": {
+      "type": "oauth2",
+      "flow": "accessCode",
+      "authorizationUrl": "https://edu.harlington.eu/oauth/authorize",
+      "tokenUrl": "https://edu.harlington.eu/oauth/token",
+      "scopes": {
+        "mcp:read": "mcp:read",
+        "mcp:simulate": "mcp:simulate",
+        "mcp:write": "mcp:write",
+        "mcp:spend:auto": "mcp:spend:auto",
+        "mcp:mutate:fiduciary": "mcp:mutate:fiduciary"
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2-auth": [
+        "mcp:read",
+        "mcp:simulate",
+        "mcp:write",
+        "mcp:spend:auto",
+        "mcp:mutate:fiduciary"
+      ]
+    }
+  ],
+  "tags": [],
+  "x-logo": "https://raw.githubusercontent.com/antica-labs/formations-mcp/main/assets/logo.png",
+  "x-support-email": "contact@harlington.eu",
+  "x-icon-brand-color": "#1F2951",
+  "x-ms-connector-metadata": [
+    {
+      "propertyName": "Website",
+      "propertyValue": "https://edu.harlington.eu"
+    },
+    {
+      "propertyName": "Privacy policy",
+      "propertyValue": "https://edu.harlington.eu/confidentialite"
+    },
+    {
+      "propertyName": "Terms of service",
+      "propertyValue": "https://edu.harlington.eu/cgv"
+    },
+    {
+      "propertyName": "Support email",
+      "propertyValue": "contact@harlington.eu"
+    },
+    {
+      "propertyName": "Logo URL",
+      "propertyValue": "https://raw.githubusercontent.com/antica-labs/formations-mcp/main/assets/logo.png"
+    }
+  ]
+}

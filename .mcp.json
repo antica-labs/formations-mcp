@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "formations": {
+      "type": "http",
+      "url": "https://edu.harlington.eu/api/mcp"
+    }
+  }
+}
